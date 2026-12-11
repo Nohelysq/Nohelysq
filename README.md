@@ -1,72 +1,53 @@
-<div align="center">
+<img src="./assets/header.svg" width="100%" alt="Nohely - Desarrolladora Full-Stack y Mobile" />
 
-# Nohely
+## Sobre mí
 
-**Full-Stack & Mobile Developer**
+Desarrolladora de software full-stack con enfoque en backend (**PHP / Laravel**) y desarrollo móvil (**Flutter**), basada en Venezuela y disponible para trabajo remoto. Construyo aplicaciones de principio a fin: diseño de bases de datos relacionales, lógica de negocio, control de acceso, APIs REST, interfaces cuidadas y despliegue.
 
-Construyo aplicaciones web y móviles limpias, escalables y bien estructuradas.
-
-[Proyectos](#-proyectos-destacados) · [Stack](#-stack) · [Contacto](#-contacto)
-
-</div>
-
----
-
-## 👩‍💻 Sobre mí
-
-Desarrolladora de software enfocada en crear aplicaciones web y móviles funcionales, mantenibles y con una interfaz cuidada. Me interesa tanto la arquitectura del backend como el detalle visual de cada pantalla.
-
-| | |
-|---|---|
-| 🔭 **Trabajando en** | Apps multiplataforma con Flutter y sistemas web con Laravel y MySQL |
-| 🌱 **Profundizando en** | Integración de APIs REST, arquitecturas modulares y buenas prácticas |
-| 💬 **Pregúntame sobre** | PHP/Laravel, Flutter, bases de datos relacionales y consumo de APIs |
-
-> [!TIP]
-> Cada color, componente y línea de código debe tener un propósito claro.
+- 🎓 **Formación:** Técnico en Informática — UPTP "J.J. Montilla" (2026). Actualmente cursando Ingeniería en Informática.
+- 💼 **Disponibilidad:** Abierta a trabajo remoto remunerado (Backend PHP/Laravel, Full-Stack o Mobile con Flutter), a tiempo completo, medio tiempo o por proyecto.
+- 🌐 **Idiomas:** Español (nativo) · Inglés (intermedio, B2).
+- 💬 **Pregúntame sobre:** Arquitectura en Laravel, aplicaciones multiplataforma en Flutter, diseño en MySQL y consumo de APIs REST.
 
 ---
 
-## 🛠️ Stack
+## Stack tecnológico
 
-| Área | Tecnologías |
-|---|---|
-| **Backend** | `PHP` `Laravel` `Python` |
-| **Base de datos** | `MySQL` |
-| **Móvil** | `Flutter` `Dart` |
-| **Frontend** | `JavaScript` `HTML5` `CSS3` |
-| **APIs** | `REST` |
-| **Herramientas** | `Git` `GitHub` `VS Code` |
+<img src="./assets/skills.svg" width="100%" alt="Stack: PHP, Laravel, Python, MySQL, APIs REST, Flutter, Dart, JavaScript, HTML5, CSS3, Git, GitHub, VS Code" />
+
+- **Backend & APIs:** PHP 8, Laravel 12/13, Livewire 3, Eloquent ORM, Laravel Sanctum, APIs REST, control de acceso por roles (RBAC), PHPUnit.
+- **Frontend:** JavaScript, HTML5, CSS3, Tailwind CSS, Bootstrap 5, Alpine.js, Blade.
+- **Móvil:** Flutter, Dart, consumo de APIs y persistencia local (`shared_preferences`).
+- **Bases de datos & DevOps:** MySQL 8, Docker, Docker Compose, Git, GitHub, Python, Bash.
 
 ---
 
-## 📌 Proyectos destacados
+## Proyectos destacados
 
-<!-- Reemplaza los datos de ejemplo por tus repositorios reales -->
+### 🏥 SIGA — Sistema Integrado de Gestión Universitaria (Módulo de Salud)
+Colaboradora full-stack en la plataforma multi-sede de bienestar estudiantil para la UPTP "J.J. Montilla".
+- Desarrollo de flujos de consulta clínica, búsqueda dinámica de pacientes y médicos, historial de patologías y descuento automatizado de inventario en farmacia.
+- Implementación de permisos granulares basados en roles, generación de reportes (PDF, Word y Excel) y pruebas automatizadas con PHPUnit.
+- **Tecnologías:** `Laravel 12/13` · `Livewire 3` · `Tailwind CSS` · `MySQL 8` · `Docker` · `PHPUnit`
 
-| Proyecto | Descripción | Tecnologías |
-|---|---|---|
-| [NOMBRE-DEL-REPO-1](https://github.com/Nohelysq/NOMBRE-DEL-REPO-1) | Qué hace y qué problema resuelve | `Laravel` `MySQL` |
-| [NOMBRE-DEL-REPO-2](https://github.com/Nohelysq/NOMBRE-DEL-REPO-2) | Qué hace y qué problema resuelve | `Flutter` `API REST` |
+### 🏫 Sistema de Inscripción y Gestión de Personal — Liceo Gral. Juan Guillermo Iribarren
+Líder de proyecto y desarrolladora full-stack principal (2024 – 2026).
+- Diseño de la arquitectura de base de datos relacional e implementación de inscripción estudiantil, prosecución académica, asignación de secciones por percentiles y registros de auditoría.
+- Cobertura de calidad respaldada por 177 pruebas automatizadas en PHPUnit.
+- **Tecnologías:** `Laravel 12` · `Livewire 3` · `Bootstrap 5` · `MySQL 8` · `PHPUnit`
 
-<details>
-<summary>Ver más proyectos</summary>
-
-<br>
-
-| Proyecto | Descripción | Tecnologías |
-|---|---|---|
-| [NOMBRE-DEL-REPO-3](https://github.com/Nohelysq/NOMBRE-DEL-REPO-3) | Qué hace y qué problema resuelve | `PHP` `MySQL` |
-
-</details>
+### 💜 [Kambio — Calculadora y Conversor de Divisas](https://github.com/roxanita17/Calculadora-de-dolar)
+Aplicación móvil orientada a compras cotidianas con conversión y cálculo matemático en tiempo real.
+- Consulta paralela de tasas (Dólar BCV, Euro BCV y USDT) con respaldo en caché local para uso sin conexión y soporte de tasa manual.
+- Visor multilínea con cursor táctil (*pointer*) para editar operaciones largas, conversión individual al vuelo (`$→Bs` / `Bs→$`) y temas claro/oscuro en Material 3.
+- **Tecnologías:** `Flutter` · `Dart` · `APIs REST` · `Material 3`
 
 ---
 
-## 📫 Contacto
+## Contacto
 
-<div align="center">
-
-[**GitHub**](https://github.com/Nohelysq)
-<!-- · [**LinkedIn**](https://linkedin.com/in/TU-USUARIO) · [**Correo**](mailto:TU-CORREO@ejemplo.com) -->
-
-</div>
+- 🐙 **GitHub:** [github.com/Nohelysq](https://github.com/Nohelysq)
+<!-- Descomenta y agrega tus enlaces cuando quieras:
+- 💼 **LinkedIn:** [linkedin.com/in/TU-USUARIO](https://linkedin.com/in/TU-USUARIO)
+- 📧 **Correo:** [tu-correo@ejemplo.com](mailto:tu-correo@ejemplo.com)
+-->
