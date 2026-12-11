@@ -25,7 +25,7 @@ Desarrolladora de software full-stack con enfoque en backend (**PHP / Laravel**)
 ## Proyectos destacados
 
 <details>
-<summary>🏥 <strong>SIGA — Sistema Integrado de Gestión Universitaria (Módulo de Salud)</strong> · <code>Laravel</code> <code>Livewire</code> <code>MySQL</code></summary>
+<summary><b>🏥 SIGA — Sistema Integrado de Gestión Universitaria (Módulo de Salud)</b></summary>
 
 <br>
 
@@ -39,7 +39,7 @@ Colaboradora full-stack en la plataforma multi-sede de bienestar estudiantil par
 <br>
 
 <details>
-<summary>🏫 <strong>Sistema de Inscripción y Gestión de Personal — Liceo Gral. Juan Guillermo Iribarren</strong> · <code>Laravel</code> <code>MySQL</code></summary>
+<summary><b>🏫 Sistema de Inscripción y Gestión de Personal — Liceo Gral. Juan Guillermo Iribarren</b></summary>
 
 <br>
 
@@ -53,7 +53,7 @@ Líder de proyecto y desarrolladora full-stack principal (2024 – 2026).
 <br>
 
 <details>
-<summary>💜 <strong>Kambio — Calculadora y Conversor de Divisas</strong> · <code>Flutter</code> <code>Dart</code> <code>APIs REST</code></summary>
+<summary><b>💜 Kambio — Calculadora y Conversor de Divisas</b></summary>
 
 <br>
 
