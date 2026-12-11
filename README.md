@@ -6,9 +6,9 @@
 
 **`PHP`** · **`Laravel`** · **`Flutter`**
 
-📍 Venezuela &nbsp;|&nbsp; 🌎 Trabajo remoto &nbsp;|&nbsp; 🎓 Técnico en Informática &nbsp;|&nbsp; 🗣️ Español · Inglés B2
+📍 Venezuela &nbsp;| &nbsp; 🎓 Técnico en Informática &nbsp;|&nbsp; 🗣️ Español · Inglés B2
 
-[📌 Proyectos](#-proyectos-destacados) &nbsp;·&nbsp; [🛠️ Stack](#️-stack-tecnológico) &nbsp;·&nbsp; [📧 Correo](nohelysq2006@gmail.com) &nbsp;·&nbsp; [🐙 GitHub](https://github.com/Nohelysq)
+[📌 Proyectos](#-proyectos-destacados) &nbsp;·&nbsp; [🛠️ Stack](#️-stack-tecnológico) &nbsp;·&nbsp; [📧 Correo](mailto:nohelysq2006@gmail.com) &nbsp;·&nbsp; [🐙 GitHub](https://github.com/Nohelysq)
 
 </div>
 
