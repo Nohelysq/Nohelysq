@@ -47,7 +47,8 @@ Aplicación móvil orientada a compras cotidianas con conversión y cálculo mat
 ## Contacto
 
 - 🐙 **GitHub:** [github.com/Nohelysq](https://github.com/Nohelysq)
+- 📧 **Correo:** [nohelysq2006@gmail.com](mailto:nohelysq2006@gmail.com)
 <!-- Descomenta y agrega tus enlaces cuando quieras:
 - 💼 **LinkedIn:** [linkedin.com/in/TU-USUARIO](https://linkedin.com/in/TU-USUARIO)
-- 📧 **Correo:** [tu-correo@ejemplo.com](mailto:tu-correo@ejemplo.com)
+- 
 -->
