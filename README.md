@@ -24,45 +24,23 @@ Desarrolladora de software full-stack con enfoque en backend (**PHP / Laravel**)
 
 ## Proyectos destacados
 
-<details>
-<summary><b>🏥 SIGA — Sistema Integrado de Gestión Universitaria (Módulo de Salud)</b></summary>
-
-<br>
-
+### 🏥 SIGA — Sistema Integrado de Gestión Universitaria (Módulo de Salud)
 Colaboradora full-stack en la plataforma multi-sede de bienestar estudiantil para la UPTP "J.J. Montilla".
 - Desarrollo de flujos de consulta clínica, búsqueda dinámica de pacientes y médicos, historial de patologías y descuento automatizado de inventario en farmacia.
 - Implementación de permisos granulares basados en roles, generación de reportes (PDF, Word y Excel) y pruebas automatizadas con PHPUnit.
 - **Tecnologías:** `Laravel 12/13` · `Livewire 3` · `Tailwind CSS` · `MySQL 8` · `Docker` · `PHPUnit`
 
-</details>
-
-<br>
-
-<details>
-<summary><b>🏫 Sistema de Inscripción y Gestión de Personal — Liceo Gral. Juan Guillermo Iribarren</b></summary>
-
-<br>
-
+### 🏫 Sistema de Inscripción y Gestión de Personal — Liceo Gral. Juan Guillermo Iribarren
 Líder de proyecto y desarrolladora full-stack principal (2024 – 2026).
 - Diseño de la arquitectura de base de datos relacional e implementación de inscripción estudiantil, prosecución académica, asignación de secciones por percentiles y registros de auditoría.
 - Cobertura de calidad respaldada por 177 pruebas automatizadas en PHPUnit.
 - **Tecnologías:** `Laravel 12` · `Livewire 3` · `Bootstrap 5` · `MySQL 8` · `PHPUnit`
 
-</details>
-
-<br>
-
-<details>
-<summary><b>💜 Kambio — Calculadora y Conversor de Divisas</b></summary>
-
-<br>
-
-Aplicación móvil orientada a compras cotidianas con conversión y cálculo matemático en tiempo real ([Ver repositorio](https://github.com/roxanita17/Calculadora-de-dolar)).
+### 💜 [Kambio — Calculadora y Conversor de Divisas](https://github.com/roxanita17/Calculadora-de-dolar)
+Aplicación móvil orientada a compras cotidianas con conversión y cálculo matemático en tiempo real.
 - Consulta paralela de tasas (Dólar BCV, Euro BCV y USDT) con respaldo en caché local para uso sin conexión y soporte de tasa manual.
 - Visor multilínea con cursor táctil (*pointer*) para editar operaciones largas, conversión individual al vuelo (`$→Bs` / `Bs→$`) y temas claro/oscuro en Material 3.
 - **Tecnologías:** `Flutter` · `Dart` · `APIs REST` · `Material 3`
-
-</details>
 
 ---
 
